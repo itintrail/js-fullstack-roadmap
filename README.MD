@@ -1,6 +1,4 @@
-node_modules/
 # js-fullstack-roadmap
-
 JavaScript full-stack learning roadmap — Zero to Advanced.
 Frontend → Backend → Full-Stack → Network Automation.
 
